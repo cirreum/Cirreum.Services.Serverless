@@ -1,5 +1,11 @@
 # Cirreum.Services.Serverless
 
+> [!WARNING]
+> **Deprecated.** The Cirreum serverless host is retired. This package is no longer maintained;
+> 1.0.67 is the final version. There is no replacement package. For work that runs once and exits,
+> see [Cirreum.Runtime.Console](https://github.com/cirreum/Cirreum.Runtime.Console). The content
+> below is kept for applications still running on this package.
+
 [![NuGet Version](https://img.shields.io/nuget/v/Cirreum.Services.Serverless.svg?style=flat-square&labelColor=1F1F1F&color=003D8F)](https://www.nuget.org/packages/Cirreum.Services.Serverless/)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/Cirreum.Services.Serverless.svg?style=flat-square&labelColor=1F1F1F&color=003D8F)](https://www.nuget.org/packages/Cirreum.Services.Serverless/)
 [![GitHub Release](https://img.shields.io/github/v/release/cirreum/Cirreum.Services.Serverless?style=flat-square&labelColor=1F1F1F&color=FF3B2E)](https://github.com/cirreum/Cirreum.Services.Serverless/releases)
